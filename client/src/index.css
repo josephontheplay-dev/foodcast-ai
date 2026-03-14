@@ -138,3 +138,39 @@
     }
   }
 }
+
+@media print {
+  /* Show only the study plan document */
+  body > * { display: none !important; }
+  #study-plan-print { display: block !important; }
+
+  /* Reset for print */
+  #study-plan-print {
+    color: #111 !important;
+    background: #fff !important;
+    font-size: 10.5pt;
+    line-height: 1.5;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  /* Page breaks */
+  .print-page-break { page-break-before: always; }
+  .print-no-break { page-break-inside: avoid; }
+
+  /* Hide interactive / decorative elements */
+  button, input, nav, [data-slot="tabs-list"] { display: none !important; }
+  [data-slot="tabs-content"] { display: block !important; opacity: 1 !important; }
+
+  /* Ensure chart SVGs render */
+  .recharts-wrapper { width: 100% !important; }
+
+  /* Force color printing */
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* Typography */
+  h1, h2, h3, h4 { color: #111 !important; }
+
+  /* App header (outside print region) should be hidden */
+  header { display: none !important; }
+}
