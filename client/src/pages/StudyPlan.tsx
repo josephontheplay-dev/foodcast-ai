@@ -39,7 +39,7 @@ export default function StudyPlan() {
       <main className="container py-8 print:py-0 print:px-0">
         <Tabs defaultValue="plan" className="space-y-6">
           <TabsList className="print:hidden">
-            <TabsTrigger value="plan">Plan Completo</TabsTrigger>
+            <TabsTrigger value="plan">Dashboard</TabsTrigger>
             <TabsTrigger value="notion">Notion Sync</TabsTrigger>
           </TabsList>
 
