@@ -18,7 +18,7 @@ export default function StudyPlan() {
       <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-sm print:hidden">
         <div className="container flex h-14 items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <a href="/" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            <a href="/home" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               ← FoodCast AI
             </a>
             <span className="text-muted-foreground/40">·</span>
